@@ -37,7 +37,7 @@ guide, you can skip ahead to Step 5.
 2. **Configure WinRM for PowerShell** on the Distributed Engine servers:
    - [WinRM for PowerShell](https://docs.delinea.com/online-help/secret-server/api-scripting/scripting/powershell-scripts/powershell-winrm/configuring-winrm-powershell/index.htm)
    - [CredSSP for WinRM with PowerShell](https://docs.delinea.com/online-help/secret-server/api-scripting/scripting/powershell-scripts/powershell-winrm/configuring-winrm-powershell/index.htm)
-   - [PowerShell Wellness Checker](http://updates.thycotic.net/tools/powershell.wellnesschecker.zip) (ignore network adapter error if domain joined)
+   - [PowerShell Wellness Checker](http://updates.thycotic.net/tools/powershell.wellnesschecker.zip) (ignore network adapter error if domain joined) - Follow any remediation steps in this thoroughly, CredSSP Client and Server need to enabled on the server, but the group policy for 'Allow delegating fresh credentials' will need to be set using 'wsman/servername.FQDN' (case sensitive).
 3. **Webservices enabled in Secret Server** — enabled out of the box on Platform.
 
 ## Step 1: Create a Service User
