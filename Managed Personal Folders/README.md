@@ -91,12 +91,11 @@ group used as a folder owner.
    - **Create Group → Local Group**.
    - Name: `Corp - Personal Folder Users`.
    - **Save**.
-   - Add the Service User from Step 1 as a member.
 3. **Create Admin Group:**
    - **Create Group → Local Group**.
    - Name: `Corp - Personal Folder Admins`.
    - **Save**.
-
+   - Add the Service User from Step 1 as a member.
 ## Step 5: Create Root Parent Folder & Assign Access
 
 Create the parent folder under which each user's personal tree will live.
